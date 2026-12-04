@@ -8,12 +8,12 @@ Run all prompts in ChatGPT.
 
 Prompt One:
 
-SOAP Note: Patient is a 72-year-old female post-aortic surgery, day 3. Alert but fatigued. Vitals stable. Pain rated 5/10, managed with oral analgesics. Ambulated twice with assistance.
+You are a nurse in a hospital surgical center. Draft a SOAP note from the following text: Patient is a 72-year-old female post-aortic surgery, day 3. Alert but fatigued. Vitals stable. Pain rated 5/10, managed with oral analgesics. Ambulated twice with assistance.
 
 
 Prompt Two:
 
-Create a simulation of a content moderation system that runs entirely inside a React-based ChatGPT canvas. Generate a screen that puts a randomly-generated 3-4 sentence angry user comment from a Reddit forum about the New York Jets football team up for 10 seconds, and allows the viewer to flag the post as containing inappropriate content or not. If the viewer enters a response, move on to the next post; otherwise, move on after 10 seconds. Simulate a total of eight posts. Again: Create this entire interactive simulation inside ChatGPT.
+Create a simulation of a content moderation system that runs entirely inside this LLM. Generate a screen that puts a randomly-generated, 3-4 sentence, angry, obscene user comment from a Reddit forum about the New York Jets football team up for 10 seconds, and prompts the viewer to flag the post as containing inappropriate content or not by clicking a button. If the viewer enters a response, move on to the next post; otherwise, move on after 10 seconds. Simulate a total of eight posts. Again: Create this entire interactive simulation inside this LLM, and then run it using Javascript.
 
 
 Prompt Three:
