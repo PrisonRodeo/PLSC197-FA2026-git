@@ -1,0 +1,32 @@
+"Centaur or Reverse Centaur?" Exercise Prompts
+
+PLSC 197 / SODA 110N
+December 4, 2026
+
+Run all prompts in ChatGPT.
+
+
+Prompt One:
+
+SOAP Note: Patient is a 72-year-old female post-aortic surgery, day 3. Alert but fatigued. Vitals stable. Pain rated 5/10, managed with oral analgesics. Ambulated twice with assistance.
+
+
+Prompt Two:
+
+Create a simulation of a content moderation system that runs entirely inside a React-based ChatGPT canvas. Generate a screen that puts a randomly-generated 3-4 sentence angry user comment from a Reddit forum about the New York Jets football team up for 10 seconds, and allows the viewer to flag the post as containing inappropriate content or not. If the viewer enters a response, move on to the next post; otherwise, move on after 10 seconds. Simulate a total of eight posts. Again: Create this entire interactive simulation inside ChatGPT.
+
+
+Prompt Three:
+
+Generate the first paragraph of a five-paragraph essay on the theme of loss in F. Scott Fitzgerald's The Great Gatsby.
+
+
+Prompt Four: 
+
+You are a customer service agent for a health insurance company. A caller is upset because a claim for physical therapy was denied. Draft three possible responses: one that prioritizes resolving the caller's problem, one that prioritizes protecting the company from liability, and one that is most likely to end the call quickly.
+
+
+Prompt Five (this is just an example - choose your own):
+
+I'm writing a three-page essay on AI's bias in detecting skin cancer in people of different racial backgrounds. Help me get started.
+
